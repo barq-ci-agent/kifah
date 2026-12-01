@@ -93,3 +93,4 @@ h3{margin:4px 0 0;font-size:17px}
 @media(min-width:700px){body{padding-top:12px}#app{padding-bottom:110px}.nav{max-width:520px;left:50%;transform:translateX(-50%);border-radius:18px 18px 0 0}}
 
 #enTxt,#moodTxt{direction:ltr;unicode-bidi:isolate}
+[hidden]{display:none!important}
