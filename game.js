@@ -116,7 +116,7 @@ function activePrayer(){for(var k=0;k<PR.length;k++){if(s.min>=PR[k].a&&s.min<=P
 var ov=$('overlay');
 function renderOverlay(){
   var key=(s.scene?'s:'+s.scene+s.si:s.event?'e:'+s.event:s.summary?'m:'+s.summary.day:'');
-  if(!key){ov.hidden=true;ov.dataset.k='';return}
+  if(!key){ov.hidden=true;ov.dataset.k='';ov.innerHTML='';return}
   if(ov.dataset.k===key)return;
   ov.dataset.k=key;ov.hidden=false;ov.innerHTML='';
   var m=document.createElement('div');

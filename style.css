@@ -91,3 +91,5 @@ h3{margin:4px 0 0;font-size:17px}
 .pop{position:fixed;pointer-events:none;font-weight:800;font-size:22px;color:#ffe58a;text-shadow:0 2px 4px #000;animation:up .8s ease-out forwards;z-index:10}
 @keyframes up{to{transform:translateY(-70px);opacity:0}}
 @media(min-width:700px){body{padding-top:12px}#app{padding-bottom:110px}.nav{max-width:520px;left:50%;transform:translateX(-50%);border-radius:18px 18px 0 0}}
+
+#enTxt,#moodTxt{direction:ltr;unicode-bidi:isolate}
