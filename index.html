@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0f1a2e">
+<title>كفاح | رحلة من الصفر</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <div class="chip"><span id="dayTxt">اليوم ١</span><b id="clockTxt">٦:٠٠ ص</b></div>
+    <div class="chip money"><span>💰</span><b id="money">٠</b></div>
+    <button id="snd" class="chip sndbtn" type="button" aria-label="الصوت">🔊</button>
+  </header>
+
+  <section class="scene" id="sceneBox">
+    <div class="sky" id="sky"></div>
+    <div class="star-layer" id="stars"></div>
+    <div class="orb" id="orb">☀️</div>
+    <div class="skyline" id="skyline"></div>
+    <div class="ground"></div>
+    <div class="hero" id="hero">🧒</div>
+    <div class="rankTag" id="rankTag">عامل يومية</div>
+  </section>
+
+  <section class="bars">
+    <div class="bar"><label>⚡ الطاقة <b id="enTxt"></b></label><div class="track"><i id="enBar"></i></div></div>
+    <div class="bar"><label>🏠 راحة البيت <b id="moodTxt"></b></label><div class="track"><i id="moodBar"></i></div></div>
+  </section>
+
+  <main>
+    <div class="panel on" id="p-work">
+      <div id="prayBanner" class="pray-banner" hidden>
+        <span id="prayTxt"></span>
+        <button type="button" id="prayBtn">صلّي 🤲</button>
+      </div>
+      <div class="tapzone">
+        <button id="tap" type="button" class="tap"><span class="tap-ic">💪</span><span class="tap-l">اشتغل</span><small id="tapSub"></small></button>
+      </div>
+      <div class="row2">
+        <button type="button" id="restBtn" class="act rest">😴 ارتاح ساعة<small>+٢٥ طاقة</small></button>
+        <button type="button" id="eatBtn" class="act eat">🍞 كُل وارتاح<small id="eatSub"></small></button>
+      </div>
+      <div class="toast" id="toast"></div>
+      <div class="info">
+        <div><span>دخلك في اليوم</span><b id="perDay">٠</b></div>
+        <div><span>العمال معاك</span><b id="workers">٠</b></div>
+        <div><span>مصاريف البيت يوميًا</span><b id="expDay">٠</b></div>
+      </div>
+    </div>
+
+    <div class="panel" id="p-biz"><h3>مشاريعك</h3><div id="bizList" class="list"></div></div>
+    <div class="panel" id="p-skill"><h3>تعلّم وطوّر نفسك</h3><div id="skillList" class="list"></div></div>
+    <div class="panel" id="p-life"><h3>حياتك</h3><div id="lifeBox" class="life"></div></div>
+  </main>
+</div>
+
+<nav class="nav">
+  <button type="button" data-t="work" class="on"><i>💼</i>الشغل</button>
+  <button type="button" data-t="biz"><i>🏭</i>المشاريع</button>
+  <button type="button" data-t="skill"><i>📚</i>تطوير</button>
+  <button type="button" data-t="life"><i>👨‍👩‍👦</i>حياتك</button>
+</nav>
+
+<div id="overlay" class="overlay" hidden></div>
+<script src="game.js"></script>
+</body>
+</html>
