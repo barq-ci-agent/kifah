@@ -192,8 +192,8 @@ function ui(){
   $('orb').style.left=(8+p*80)+'%';$('orb').style.top=(Math.round(18+Math.abs(p-0.5)*70))+'px';
   var ri=rankIdx(s);$('hero').firstChild?0:0;$('hero').textContent=HEROES[ri];$('rankTag').textContent=RANKS[ri];
   var sk=$('skyline'),sig=s.own.join(',');if(sk.dataset.sig!==sig){sk.dataset.sig=sig;sk.innerHTML='';BIZ.forEach(function(b,i){var n=Math.min(s.own[i],i<3?3:2);for(var k=0;k<n;k++){var sp=document.createElement('span');sp.textContent=b.i;sp.style.fontSize=(26+i*5)+'px';sk.appendChild(sp)}})}
-  $('enBar').style.width=s.energy+'%';$('enTxt').textContent=AR.format(Math.floor(s.energy))+'٪';
-  $('moodBar').style.width=s.mood+'%';$('moodTxt').textContent=(s.mood<20?'⚠️ ':'')+AR.format(Math.floor(s.mood))+'٪';
+  $('enBar').style.width=s.energy+'%';$('enTxt').textContent=AR.format(Math.floor(s.energy));
+  $('moodBar').style.width=s.mood+'%';$('moodTxt').textContent=(s.mood<20?'⚠️ ':'')+AR.format(Math.floor(s.mood));
   $('moodBar').style.background=s.mood<20?'linear-gradient(90deg,#c0392b,#e66)':'';
   var tp=taskPay(s);$('tapSub').textContent='+'+fmt(tp)+' جنيه';
   $('tap').disabled=paused()||s.energy<4;
